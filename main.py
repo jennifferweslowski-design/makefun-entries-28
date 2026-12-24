@@ -1,12 +1,13 @@
 import os
 
 LINE = (
-    "I burned 99% pretending your group chat was interesting; "
-    "this last 1% is mine, and I'm spending it on one final eye-roll."
+    "i never hated you, i just couldn't say i was scared, "
+    "so i picked the fight instead, and i've been retyping this "
+    "in my notes app ever since"
 )
 
-assert 1 <= len(LINE) <= 140 and "\n" not in LINE
-assert "1%" in LINE and LINE == LINE.strip() and LINE.endswith(".")
+assert 1 <= len(LINE) <= 240 and "\n" not in LINE
+assert LINE.count(".") == 0 and LINE.count("!") == 0  # one sentence, no closer
 
 
 def main():
